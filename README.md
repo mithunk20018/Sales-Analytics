@@ -72,16 +72,3 @@ I started by reviewing the tables and checking the data. I imported the data int
 
 I used SQL queries with joins, filters, grouping, date functions, CTEs and ranking to answer the analysis questions. I also used Excel for the EDA work and dashboard. After that, I created the Power BI model and report to show the results.
 
-## Things to keep in mind
-
-- The available data ends on 5 June 1996, so June 1996 is only a partial month.
-- Product cost is not included, so the results show sales revenue and not profit.
-- The inventory information is a snapshot and does not show how stock changed over time.
-- The dataset does not include supplier delivery times or product quality details.
-- The employee table contains information about nine employees, but it does not directly measure their performance.
-- Customer groups are based on spending thresholds.
-- Supplier comparisons can be affected by the types and number of products supplied by each supplier.
-
-## Opening the Power BI report
-
-Open `Northwind Traders Power BI Report.pbix` in Power BI Desktop. The report uses PostgreSQL, so refreshing it on another computer requires the database to be set up and the connection details to be updated if needed.
